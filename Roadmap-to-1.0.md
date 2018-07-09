@@ -38,4 +38,5 @@ This should contain the rest of the logic of today's nodeS7. Some desired charac
 ### Wishlist ###
 The following items are to be implemented in the following 1.x versions
 - [ ] Add missing types and aliases ([#3](https://github.com/plcpeople/nodeS7/issues/3))
-- Errorcode and text instead of "BAD255"
+- [ ] Errorcode and text instead of "BAD255"
+- [ ] Testing / Continuous Integration
